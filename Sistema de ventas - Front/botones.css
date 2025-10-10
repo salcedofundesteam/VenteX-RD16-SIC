@@ -1,0 +1,67 @@
+
+
+.nuevo:hover {
+  background: linear-gradient(90deg, #3898ff, #49a1ff);
+}
+
+button.nuevo {
+    background: linear-gradient(90deg, #3898ff, #007bff);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px; 
+  transition: background 0.3s ease;
+}
+
+button.nuevo:hover {
+  background-color: #218838;
+}
+
+button.nuevo i {
+  font-size: 16px;
+}
+
+.estado-btns button {
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  color: #fff;
+  font-weight: 550;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9em;
+  transition: background 0.3s ease;
+  margin-right: 8px;
+}
+
+button.verde {
+  background-color: #14d685;
+}
+button.verde:hover {
+  background-color: #0aec82;
+}
+
+button.rojo {
+  background-color: #e6213e;
+}
+button.rojo:hover {
+  background-color: #ff0346;
+}
+
+button.gris {
+  background-color: #6c757d;
+}
+button.gris:hover {
+  background-color: #5a6268;
+}
+
+.estado-btns button i {
+  font-size: 16px;
+}

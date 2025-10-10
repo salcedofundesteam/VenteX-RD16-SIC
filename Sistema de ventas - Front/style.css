@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  height: 100vh;
+  display: flex;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+}
+
+/* ======== SIDEBAR ======== */
+.sidebar {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, #0062ff, #0044cc);
+  color: #fff;
+  width: 220px;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px #0000001a;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 1.5em;
+  letter-spacing: 1px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.sidebar li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.02);
+}
+
+.sidebar li.active {
+  background-color: rgba(255, 255, 255, 0.3);
+  font-weight: 600;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: #f8fbff;
+  overflow-y: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e2e6ea;
+  padding-bottom: 15px;
+}
+
+header h1 {
+  font-size: 1.6em;
+  color: #222;
+}
+
+.usuario {
+  font-weight: 600;
+  color: #555;
+  background-color: #e9ecef;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+/* ======== FILTROS Y BOTONES ======== */
+.filtros {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.estado-btns button {
+  margin-left: 8px;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s ease, opacity 0.3s;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  border: none;
+  font-family: "Segoe UI", sans-serif;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px #0000000d;
+}
+
+/* Encabezados */
+th {
+  text-align: center;
+  padding: 14px 10px;
+  background-color: #007bff;
+  color: #ffffff;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Celdas */
+td {
+  text-align: center;
+  padding: 12px 10px;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0; /* línea muy suave */
+}
+
+/* Alternancia de filas */
+tr:nth-child(even) {
+  background-color: #fcfdfe;
+}
+
+/* Hover sutil */
+tr:hover {
+  background-color: #f5f7ff;
+  transition: background 0.3s ease;
+}
+
+.estado {
+  color: white;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.factura,
+.anular {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.factura {
+  background-color: #007bff;
+}
+.anular {
+  background-color: #dc3545;
+}
+
+.factura:hover {
+  background-color: #0056b3;
+}
+.anular:hover {
+  background-color: #c82333;
+}
+
+.paginacion {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.paginacion button {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  margin: 3px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.paginacion button:hover {
+  background-color: #e7f1ff;
+  border-color: #007bff;
+}
+
+.paginacion button.activo {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+/* ======== SCROLLBAR MODERNA ======== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #b6b6b6;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+/* botones */
+
+.tabla button {
+  border: none;
+  border-radius: 20px;
+  padding: 6px 12px;
+  font-weight: 500;
+  color: #fff;
+  cursor: pointer;
+  margin: 0 4px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9em;
+}
+
+/* editar */
+.editar {background-color: #0000000d;
+}
+.editar:hover {
+  transform: translateY(-2px);
+}
+
+/* eliminar */
+.eliminar {
+  border: solid 1px #ff0000;
+}
+.eliminar:hover {
+  background: #ff0000;
+  transform: translateY(-2px);
+}
+
+.editar:active,
+.eliminar:active {
+  transform: scale(0.96);
+}
+
+/* iconos menu */
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  color: #ffffff;
+  transition: background 0.3s, transform 0.2s;
+  font-weight: 500;
+}
+
+.sidebar li i {
+  font-size: 22px;
+  color: #f0f0f0;
+  width: 24px;
+  text-align: center;
+  transition: color 0.3s;
+}
+
+.sidebar li:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: translateX(4px);
+}
+
+.sidebar li.active {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.sidebar li.active i {
+  color: #ffffff;
+}
+
+/* Logo */
+.sidebar img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 12px; /* esquinas redondeadas */
+  transition: transform 0.3s ease;
+}
+
+.sidebar img:hover {
+  transform: scale(1.05); /* efecto hover ligero */
+}

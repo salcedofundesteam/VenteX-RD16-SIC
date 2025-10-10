@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Ventas</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/botones.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <img class="img" src="img/ventas.png" alt="" />
+        <h2>Inicio</h2>
+        <ul>
+          <li class="active" onclick="location.href='index.html'">
+            <i class="ri-home-line"></i> Inicio
+          </li>
+          <li onclick="location.href='pages/clientes.html'">
+            <i class="ri-user-3-line"></i> Clientes
+          </li>
+          <li onclick="location.href='pages/productos.html'">
+            <i class="ri-box-3-line"></i> Productos
+          </li>
+          <li onclick="location.href='pages/compras.html'">
+            <i class="ri-shopping-bag-3-line"></i> Compras
+          </li>
+          <li onclick="location.href='pages/ventas.html'">
+            <i class="ri-cash-line"></i> Ventas
+          </li>
+        </ul>
+      </aside>
+
+      <main class="main">
+        <header>
+          <h1>Listado Pedidos VenteX</h1>
+          <div class="usuario">Administrador</div>
+        </header>
+
+        <div class="filtros">
+
+       
+          <button class="nuevo"><i class="fa-solid fa-plus"></i> Nuevo</button>
+
+          <div id="formularioNuevo" style="display: none">
+            <input type="text" id="cliente" placeholder="Cliente" />
+            <input type="number" id="total" placeholder="Total" />
+            <button id="guardar">Guardar</button>
+          </div>
+
+          <div class="estado-btns">
+            <button class="verde">
+              <i class="fa-solid fa-check"></i> Pagado
+            </button>
+            <button class="rojo">
+              <i class="fa-solid fa-xmark"></i> Anulada
+            </button>
+            <button class="gris"><i class="fa-solid fa-list"></i> Todo</button>
+          </div>
+        </div>
+
+        <section class="tabla">
+          <table>
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Total Factura</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="tablaPedidos"></tbody>
+          </table>
+        </section>
+
+        <div class="paginacion">
+          <button><i class="fa-solid fa-angle-left"></i></button>
+          <button class="activo">1</button>
+          <button>2</button>
+          <button>3</button>
+          <button><i class="fa-solid fa-angle-right"></i></button>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>

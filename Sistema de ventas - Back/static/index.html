@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Ventas y Productos</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/theme/dark.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Ventas y Productos</h1>
+        <div class="theme-toggle">
+            <button id="themeToggle">Cambiar Tema</button>
+        </div>
+    </header>
+    
+    <main>
+        <div class="stats-summary">
+            <div class="stat-card" id="totalProductos">
+                <h3>Total Productos</h3>
+                <p class="stat-value">0</p>
+            </div>
+            <div class="stat-card" id="valorInventario">
+                <h3>Valor Inventario</h3>
+                <p class="stat-value">$0</p>
+            </div>
+            <div class="stat-card" id="totalVentas">
+                <h3>Total Ventas</h3>
+                <p class="stat-value">0</p>
+            </div>
+            <div class="stat-card" id="ingresosTotales">
+                <h3>Ingresos Totales</h3>
+                <p class="stat-value">$0</p>
+            </div>
+        </div>
+        
+        <div class="dashboard">
+            <div class="chart-container">
+                <h2>Productos por Categoría</h2>
+                <div id="categoriaChart" class="chart"></div>
+            </div>
+            
+            <div class="chart-container">
+                <h2>Top 5 Productos Más Vendidos</h2>
+                <div id="topProductosChart" class="chart"></div>
+            </div>
+            
+            <div class="chart-container">
+                <h2>Ventas Mensuales</h2>
+                <div id="ventasMensualesChart" class="chart"></div>
+            </div>
+            
+            <div class="chart-container">
+                <h2>Distribución de Inventario</h2>
+                <div id="inventarioChart" class="chart"></div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>Dashboard creado por el Grupo 3 de RD16</p>
+    </footer>
+    
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>
